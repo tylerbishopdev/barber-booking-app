@@ -81,7 +81,7 @@ values
   ('Beard Trim & Shape', 'Professional beard sculpting and clean lines', 30, 2500, true),
   ('Hot Towel Shave', 'Traditional straight razor shave with hot towel treatment', 45, 4500, true),
   ('Cut & Beard Combo', 'Full haircut plus beard trim and styling', 60, 6000, true)
-on conflict do nothing;
+on conflict (name) do nothing;
 
 -- ============================================================
 -- Availability Rules (weekly recurring)
